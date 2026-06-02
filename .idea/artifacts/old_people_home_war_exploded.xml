@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="old-people-home:war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/old_people_home_war_exploded</output-path>
+    <root id="root">
+      <element id="dir-copy" path="$PROJECT_DIR$/WebContent" />
+      <element id="dir-copy" path="$PROJECT_DIR$/out/production/old-people-home" />
+      <element id="dir-copy" path="$PROJECT_DIR$/WebContent/WEB-INF" />
+      <element id="library" level="project" name="lib" />
+      <element id="module-output" name="old-people-home" />
+      <element id="javaee-facet-resources" facet="old-people-home/web/Web" />
+    </root>
+  </artifact>
+</component>
